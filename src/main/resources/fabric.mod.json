@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "compressedblocks",
+  "version": "${version}",
+
+  "name": "Better Compressed Blocks (UNOFFICIAL)",
+  "description": "An unofficial Fabric port of Better Compressed Blocks for Minecraft 1.21.1.",
+  "authors": [
+    "Fabian Roscher (original author)",
+    "JustHari01 (unofficial 1.21.1 port)"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Better-Compressed-Blocks-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Better-Compressed-Blocks-1.21.1-Fabric-Port/issues"
+  },
+
+  "license": "MIT",
+  "icon": "assets/compressedblocks/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mrlolf.compressedblocks.CompressedBlocks"
+    ],
+    "client": [
+      "net.mrlolf.compressedblocks.ClientCompressedBlocks"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
