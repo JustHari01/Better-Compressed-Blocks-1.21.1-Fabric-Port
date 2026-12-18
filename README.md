@@ -23,4 +23,4 @@ The upstream project is distributed under the MIT License. Its copyright and lic
 
 Source and issue tracking for this port: [JustHari01/Better-Compressed-Blocks-1.21.1-Fabric-Port](https://github.com/JustHari01/Better-Compressed-Blocks-1.21.1-Fabric-Port).
 
-This port and its project icon were prepared with AI assistance.
+The project icon uses the MIT-licensed upstream mod icon. AI tools assisted with compatibility work and documentation.
